@@ -1,12 +1,12 @@
 command_id: DB33.0105
 test_cases:
 - expected_values:
-    ECT: 25
+    ECT: 22
   response: |-
-    18DAF10303410541
-    18DAF10403410541
-    18DAF11103410541
-    18DAF11D03410541
+    18DAF1030341053E
+    18DAF1040341053E
+    18DAF1110341053E
+    18DAF11D0341053E
 - expected_values:
     ECT: 39
   response: |-
@@ -63,6 +63,13 @@ test_cases:
     18DAF1030341058A
     18DAF1110341058A
     18DAF11D0341058A
+- expected_values:
+    ECT: 12
+  response: |-
+    18DAF11103410534
+    18DAF10303410534
+    18DAF10403410534
+    18DAF11D03410534
 - expected_values:
     ECT: 33
   response: |-
